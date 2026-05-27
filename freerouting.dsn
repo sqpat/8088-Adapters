@@ -1,0 +1,490 @@
+(pcb freerouting.dsn
+  (parser
+    (string_quote ")
+    (space_in_quoted_tokens on)
+    (host_cad "KiCad's Pcbnew")
+    (host_version "10.0.1")
+  )
+  (resolution um 10)
+  (unit um)
+  (structure
+    (layer F.Cu
+      (type signal)
+      (property
+        (index 0)
+      )
+    )
+    (layer B.Cu
+      (type signal)
+      (property
+        (index 1)
+      )
+    )
+    (boundary
+      (path pcb 0  185420 -104140  160020 -104140  160020 -52070  185420 -52070
+            185420 -104140)
+    )
+    (plane GND (polygon F.Cu 0  190500 -107950  158750 -107950  158750 -50800  190500 -50800
+            190500 -107950))
+    (via "Via[0-1]_800:400_um")
+    (rule
+      (width 250)
+      (clearance 200)
+      (clearance 50 (type smd_smd))
+    )
+  )
+  (placement
+    (component "dip40_mod:DIP-40_W15.24mm_mod"
+      (place U2 165159.001 -53899.001 front 0 (PN 16bit_rom_dip40))
+    )
+    (component Capacitor_SMD:C_0603_1608Metric
+      (place C1 173355 -66040 front 180 (PN 100nF))
+    )
+    (component "dip40_mod:PLCC-44_THT-Socket_mod"
+      (place U1 174040.8 -72948.8 front 0 (PN 16bit_rom))
+    )
+  )
+  (library
+    (image "dip40_mod:DIP-40_W15.24mm_mod"
+      (outline (polygon signal 0  16295 -49795  -1045 -49795  -1045 1545  16295 1545))
+      (outline (path signal 120  1160 1330  1160 -12446))
+      (outline (path signal 120  1160 -38100  1160 -49530))
+      (outline (path signal 120  1160 -49590  14080 -49590))
+      (outline (path signal 120  6620 1330  1160 1330))
+      (outline (path signal 120  14080 1330  8620 1330))
+      (outline (path signal 120  14114 1330  14114 -12446))
+      (outline (path signal 120  14114 -38100  14114 -49530))
+      (outline (polygon signal 0  8560 1330  8571.46 1365.27  8601.46 1387.06  8638.54 1387.06
+            8668.54 1365.27  8680 1330  8661.95 1135.23  8608.42 947.084
+            8521.23 771.982  8403.35 615.883  8258.79 484.102  8092.48 381.127
+            7910.08 310.465  7717.8 274.522  7522.2 274.522  7329.92 310.465
+            7147.52 381.127  6981.21 484.102  6836.65 615.883  6718.77 771.982
+            6631.58 947.084  6578.05 1135.23  6560 1330  6571.46 1365.27
+            6601.46 1387.06  6638.54 1387.06  6668.54 1365.27  6680 1330
+            6680 1237.42  6716.12 1055.81  6786.98 884.743  6889.85 730.785
+            7020.78 599.855  7174.74 496.983  7345.81 426.124  7527.42 390
+            7712.58 390  7894.19 426.124  8065.26 496.983  8219.22 599.855
+            8350.15 730.785  8453.02 884.743  8523.88 1055.81  8560 1237.42
+            8560 1330))
+      (outline (path signal 100  255 270  1255 1270))
+      (outline (path signal 100  255 -49530  255 270))
+      (outline (path signal 100  1255 1270  14985 1270))
+      (outline (path signal 100  14985 1270  14985 -49530))
+      (outline (path signal 100  14985 -49530  255 -49530))
+      (pin Rect[A]Pad_1600.000000x1600.000000_um 1 0 0)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 2 0 -2540)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 3 0 -5080)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 4 0 -7620)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 5 0 -10160)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 6 0 -12700)
+      (pin Oval[A]Pad_1400.000000x1400.000000_um 7 0 -15240)
+      (pin Oval[A]Pad_1400.000000x1400.000000_um 8 0 -17780)
+      (pin Oval[A]Pad_1400.000000x1400.000000_um 9 0 -20320)
+      (pin Oval[A]Pad_1400.000000x1400.000000_um 10 0 -22860)
+      (pin Oval[A]Pad_1400.000000x1400.000000_um 11 0 -25400)
+      (pin Oval[A]Pad_1400.000000x1400.000000_um 12 0 -27940)
+      (pin Oval[A]Pad_1400.000000x1400.000000_um 13 0 -30480)
+      (pin Oval[A]Pad_1400.000000x1400.000000_um 14 0 -33020)
+      (pin Oval[A]Pad_1400.000000x1400.000000_um 15 0 -35560)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 16 0 -38100)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 17 0 -40640)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 18 0 -43180)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 19 0 -45720)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 20 0 -48260)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 21 15240 -48260)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 22 15240 -45720)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 23 15240 -43180)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 24 15240 -40640)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 25 15240 -38100)
+      (pin Oval[A]Pad_1400.000000x1400.000000_um 26 15240 -35560)
+      (pin Oval[A]Pad_1400.000000x1400.000000_um 27 15240 -33020)
+      (pin Oval[A]Pad_1400.000000x1400.000000_um 28 15240 -30480)
+      (pin Oval[A]Pad_1400.000000x1400.000000_um 29 15240 -27940)
+      (pin Oval[A]Pad_1400.000000x1400.000000_um 30 15240 -25400)
+      (pin Oval[A]Pad_1400.000000x1400.000000_um 31 15240 -22860)
+      (pin Oval[A]Pad_1400.000000x1400.000000_um 32 15240 -20320)
+      (pin Oval[A]Pad_1400.000000x1400.000000_um 33 15240 -17780)
+      (pin Oval[A]Pad_1400.000000x1400.000000_um 34 15240 -15240)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 35 15240 -12700)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 36 15240 -10160)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 37 15240 -7620)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 38 15240 -5080)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 39 15240 -2540)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 40 15240 0)
+    )
+    (image Capacitor_SMD:C_0603_1608Metric
+      (outline (polygon signal 0  -1475 725  1475 725  1475 -725  -1475 -725))
+      (outline (path signal 120  -162.779 -510  162.779 -510))
+      (outline (path signal 120  -162.779 510  162.779 510))
+      (outline (path signal 100  800 -400  -800 -400))
+      (outline (path signal 100  800 400  800 -400))
+      (outline (path signal 100  -800 -400  -800 400))
+      (outline (path signal 100  -800 400  800 400))
+      (pin RoundRect[T]Pad_875.000000x950.000000_219.582000_um_0.000000_0 1 -787.5 0)
+      (pin RoundRect[T]Pad_875.000000x950.000000_219.582000_um_0.000000_0 2 787.5 0)
+    )
+    (image "dip40_mod:PLCC-44_THT-Socket_mod"
+      (outline (polygon signal 0  10975 -18595  -13515 -18595  -13515 5895  10975 5895))
+      (outline (path signal 120  -13120 4500  -13120 -18200))
+      (outline (path signal 120  -13120 -18200  10580 -18200))
+      (outline (path signal 120  -12120 5500  -13120 4500))
+      (outline (path signal 120  -2270 5500  -12120 5500))
+      (outline (path signal 120  10580 5500  -270 5500))
+      (outline (path signal 120  10580 -18200  10580 5500))
+      (outline (path signal 100  -13020 4400  -13020 -18100))
+      (outline (path signal 100  -13020 -18100  10480 -18100))
+      (outline (path signal 100  -12020 5400  -13020 4400))
+      (outline (path signal 100  -10480 2860  -10480 -15560))
+      (outline (path signal 100  -10480 -15560  7940 -15560))
+      (outline (path signal 100  -1770 5400  -1270 4400))
+      (outline (path signal 100  -1270 4400  -770 5400))
+      (outline (path signal 100  7940 2860  -10480 2860))
+      (outline (path signal 100  7940 -15560  7940 2860))
+      (outline (path signal 100  10480 5400  -12020 5400))
+      (outline (path signal 100  10480 -18100  10480 5400))
+      (pin Rect[A]Pad_1422.400000x1422.400000_um 1 0 0)
+      (pin Round[A]Pad_1422.400000_um 2 -2540 2540)
+      (pin Round[A]Pad_1422.400000_um 3 -2540 0)
+      (pin Round[A]Pad_1422.400000_um 4 -5080 2540)
+      (pin Round[A]Pad_1422.400000_um 5 -5080 0)
+      (pin Oval[A][150.000000,0.000000]Pad_1700.000000x1422.400000_um 6 -7620 2540)
+      (pin "Oval[A][-150.000000,0.000000]Pad_1700.000000x1422.400000_um" 7 -10160 0)
+      (pin Oval[A][150.000000,0.000000]Pad_1700.000000x1422.400000_um 8 -7620 0)
+      (pin "Oval[A][-150.000000,0.000000]Pad_1700.000000x1422.400000_um" 9 -10160 -2540)
+      (pin Oval[A][150.000000,0.000000]Pad_1700.000000x1422.400000_um 10 -7620 -2540)
+      (pin "Oval[A][-150.000000,0.000000]Pad_1700.000000x1422.400000_um" 11 -10160 -5080)
+      (pin Oval[A][150.000000,0.000000]Pad_1700.000000x1422.400000_um 12 -7620 -5080)
+      (pin "Oval[A][-150.000000,0.000000]Pad_1700.000000x1422.400000_um" 13 -10160 -7620)
+      (pin Oval[A][150.000000,0.000000]Pad_1700.000000x1422.400000_um 14 -7620 -7620)
+      (pin "Oval[A][-150.000000,0.000000]Pad_1700.000000x1422.400000_um" 15 -10160 -10160)
+      (pin Oval[A][150.000000,0.000000]Pad_1700.000000x1422.400000_um 16 -7620 -10160)
+      (pin "Oval[A][-150.000000,0.000000]Pad_1700.000000x1422.400000_um" 17 -10160 -12700)
+      (pin Oval[A][150.000000,0.000000]Pad_1700.000000x1422.400000_um 18 -7620 -15240)
+      (pin Oval[A][150.000000,0.000000]Pad_1700.000000x1422.400000_um 19 -7620 -12700)
+      (pin Round[A]Pad_1422.400000_um 20 -5080 -15240)
+      (pin Round[A]Pad_1422.400000_um 21 -5080 -12700)
+      (pin Round[A]Pad_1422.400000_um 22 -2540 -15240)
+      (pin Round[A]Pad_1422.400000_um 23 -2540 -12700)
+      (pin Round[A]Pad_1422.400000_um 24 0 -15240)
+      (pin Round[A]Pad_1422.400000_um 25 0 -12700)
+      (pin Round[A]Pad_1422.400000_um 26 2540 -15240)
+      (pin Round[A]Pad_1422.400000_um 27 2540 -12700)
+      (pin "Oval[A][-150.000000,0.000000]Pad_1700.000000x1422.400000_um" 28 5080 -15240)
+      (pin Oval[A][150.000000,0.000000]Pad_1700.000000x1422.400000_um 29 7620 -12700)
+      (pin "Oval[A][-150.000000,0.000000]Pad_1700.000000x1422.400000_um" 30 5080 -12700)
+      (pin Oval[A][150.000000,0.000000]Pad_1700.000000x1422.400000_um 31 7620 -10160)
+      (pin "Oval[A][-150.000000,0.000000]Pad_1700.000000x1422.400000_um" 32 5080 -10160)
+      (pin Oval[A][150.000000,0.000000]Pad_1700.000000x1422.400000_um 33 7620 -7620)
+      (pin "Oval[A][-150.000000,0.000000]Pad_1700.000000x1422.400000_um" 34 5080 -7620)
+      (pin Oval[A][150.000000,0.000000]Pad_1700.000000x1422.400000_um 35 7620 -5080)
+      (pin "Oval[A][-150.000000,0.000000]Pad_1700.000000x1422.400000_um" 36 5080 -5080)
+      (pin Oval[A][150.000000,0.000000]Pad_1700.000000x1422.400000_um 37 7620 -2540)
+      (pin "Oval[A][-150.000000,0.000000]Pad_1700.000000x1422.400000_um" 38 5080 -2540)
+      (pin Oval[A][150.000000,0.000000]Pad_1700.000000x1422.400000_um 39 7620 0)
+      (pin "Oval[A][-150.000000,0.000000]Pad_1700.000000x1422.400000_um" 40 5080 2540)
+      (pin "Oval[A][-150.000000,0.000000]Pad_1700.000000x1422.400000_um" 41 5080 0)
+      (pin Round[A]Pad_1422.400000_um 42 2540 2540)
+      (pin Round[A]Pad_1422.400000_um 43 2540 0)
+      (pin Round[A]Pad_1422.400000_um 44 0 2540)
+    )
+    (padstack Round[A]Pad_1422.400000_um
+      (shape (circle F.Cu 1422.4))
+      (shape (circle B.Cu 1422.4))
+      (attach off)
+    )
+    (padstack Oval[A]Pad_1400.000000x1400.000000_um
+      (shape (path F.Cu 1400  0 0  0 0))
+      (shape (path B.Cu 1400  0 0  0 0))
+      (attach off)
+    )
+    (padstack "Oval[A][-150.000000,0.000000]Pad_1700.000000x1422.400000_um"
+      (shape (path F.Cu 1422.4  -288.8 0  -11.2 0))
+      (shape (path B.Cu 1422.4  -288.8 0  -11.2 0))
+      (attach off)
+    )
+    (padstack Oval[A][150.000000,0.000000]Pad_1700.000000x1422.400000_um
+      (shape (path F.Cu 1422.4  11.2 0  288.8 0))
+      (shape (path B.Cu 1422.4  11.2 0  288.8 0))
+      (attach off)
+    )
+    (padstack Oval[A]Pad_1600.000000x1600.000000_um
+      (shape (path F.Cu 1600  0 0  0 0))
+      (shape (path B.Cu 1600  0 0  0 0))
+      (attach off)
+    )
+    (padstack RoundRect[T]Pad_875.000000x950.000000_219.582000_um_0.000000_0
+      (shape (polygon F.Cu 0  -438.332 256.25  -421.617 340.28  -374.018 411.518  -302.78 459.117
+            -218.75 475.832  218.75 475.832  302.78 459.117  374.018 411.518
+            421.617 340.28  438.332 256.25  438.332 -256.25  421.617 -340.28
+            374.018 -411.518  302.78 -459.117  218.75 -475.832  -218.75 -475.832
+            -302.78 -459.117  -374.018 -411.518  -421.617 -340.28  -438.332 -256.25
+            -438.332 256.25))
+      (attach off)
+    )
+    (padstack Rect[A]Pad_1422.400000x1422.400000_um
+      (shape (rect F.Cu -711.2 -711.2 711.2 711.2))
+      (shape (rect B.Cu -711.2 -711.2 711.2 711.2))
+      (attach off)
+    )
+    (padstack Rect[A]Pad_1600.000000x1600.000000_um
+      (shape (rect F.Cu -800 -800 800 800))
+      (shape (rect B.Cu -800 -800 800 800))
+      (attach off)
+    )
+    (padstack "Via[0-1]_800:400_um"
+      (shape (circle F.Cu 800))
+      (shape (circle B.Cu 800))
+      (attach off)
+    )
+  )
+  (network
+    (net "DIP01 PLCC02 IC"
+      (pins U2-1 U1-2)
+    )
+    (net "DIP02 PLCC03 AD14"
+      (pins U2-2 U1-3)
+    )
+    (net "DIP03 PLCC04 AD13"
+      (pins U2-3 U1-4)
+    )
+    (net "DIP04 PLCC05 AD12"
+      (pins U2-4 U1-5)
+    )
+    (net "DIP04 PLCC06 AD11"
+      (pins U2-5 U1-6)
+    )
+    (net "DIP06 PLCC07 AD10"
+      (pins U2-6 U1-7)
+    )
+    (net "DIP07 PLCC08 AD9"
+      (pins U2-7 U1-8)
+    )
+    (net "DIP08 PLCC09 AD8"
+      (pins U2-8 U1-9)
+    )
+    (net "DIP09 PLCC10 AD7"
+      (pins U2-9 U1-10)
+    )
+    (net "DIP10 PLCC11 AD6"
+      (pins U2-10 U1-11)
+    )
+    (net "DIP11 PLCC12 AD5"
+      (pins U2-11 U1-12)
+    )
+    (net "DIP13 PLCC14 AD3"
+      (pins U2-13 U1-14)
+    )
+    (net "DIP14 PLCC15 AD2"
+      (pins U2-14 U1-15)
+    )
+    (net "DIP15 PLCC16 AD1"
+      (pins U2-15 U1-16)
+    )
+    (net "DIP16 PLCC17 AD0"
+      (pins U2-16 U1-17)
+    )
+    (net "DIP17 PLCC19 NMI"
+      (pins U2-17 U1-19)
+    )
+    (net "DIP18 PLCC20 INT"
+      (pins U2-18 U1-20)
+    )
+    (net "DIP19 PLCC21 CLK"
+      (pins U2-19 U1-21)
+    )
+    (net "DIP22 PLCC25 READY"
+      (pins U2-22 U1-25)
+    )
+    (net "DIP23 PLCC26 POLL"
+      (pins U2-23 U1-26)
+    )
+    (net "DIP24 PLCC27 INTAK"
+      (pins U2-24 U1-27)
+    )
+    (net "DIP25 PLCC28 ASTB"
+      (pins U2-25 U1-28)
+    )
+    (net "DIP26 PLCC29 BUFEN"
+      (pins U2-26 U1-29)
+    )
+    (net "DIP27 PLCC30 BUFRW"
+      (pins U2-27 U1-30)
+    )
+    (net "DIP28 PLCC31 IOM"
+      (pins U2-28 U1-31)
+    )
+    (net "DIP29 PLCC32 WR"
+      (pins U2-29 U1-32)
+    )
+    (net GND
+      (pins U2-20 C1-2 U1-22 U1-23)
+    )
+    (net "DIP31 PLCC34 HLDRQ"
+      (pins U2-31 U1-34)
+    )
+    (net "DIP32 PLCC35 RD"
+      (pins U2-32 U1-35)
+    )
+    (net "DIP33 PLCC36 SLG"
+      (pins U2-33 U1-36)
+    )
+    (net "DIP34 PLCC37 UBE"
+      (pins U2-34 U1-37)
+    )
+    (net "DIP35 PLCC38 A19"
+      (pins U2-35 U1-38)
+    )
+    (net "DIP36 PLCC40 A18"
+      (pins U2-36 U1-40)
+    )
+    (net "DIP37 PLCC41 A17"
+      (pins U2-37 U1-41)
+    )
+    (net "DIP38 PLCC42 A16"
+      (pins U2-38 U1-42)
+    )
+    (net "DIP39 PLCC43 AD15"
+      (pins U2-39 U1-43)
+    )
+    (net "Net-(C1-Pad1)"
+      (pins U2-40 C1-1 U1-44)
+    )
+    (net "DIP12 PLCC13 AD4"
+      (pins U2-12 U1-13)
+    )
+    (net "NC PLCC18"
+      (pins U1-18)
+    )
+    (net "DIP21 PLCC24 RESET"
+      (pins U2-21 U1-24)
+    )
+    (net "DIP30 PLCC33 HLDAK"
+      (pins U2-30 U1-33)
+    )
+    (net "NC PLCC39"
+      (pins U1-39)
+    )
+    (class kicad_default "DIP01 PLCC02 IC" "DIP02 PLCC03 AD14" "DIP03 PLCC04 AD13"
+      "DIP04 PLCC05 AD12" "DIP04 PLCC06 AD11" "DIP06 PLCC07 AD10" "DIP07 PLCC08 AD9"
+      "DIP08 PLCC09 AD8" "DIP09 PLCC10 AD7" "DIP10 PLCC11 AD6" "DIP11 PLCC12 AD5"
+      "DIP12 PLCC13 AD4" "DIP13 PLCC14 AD3" "DIP14 PLCC15 AD2" "DIP15 PLCC16 AD1"
+      "DIP16 PLCC17 AD0" "DIP17 PLCC19 NMI" "DIP18 PLCC20 INT" "DIP19 PLCC21 CLK"
+      "DIP21 PLCC24 RESET" "DIP22 PLCC25 READY" "DIP23 PLCC26 POLL" "DIP24 PLCC27 INTAK"
+      "DIP25 PLCC28 ASTB" "DIP26 PLCC29 BUFEN" "DIP27 PLCC30 BUFRW" "DIP28 PLCC31 IOM"
+      "DIP29 PLCC32 WR" "DIP30 PLCC33 HLDAK" "DIP31 PLCC34 HLDRQ" "DIP32 PLCC35 RD"
+      "DIP33 PLCC36 SLG" "DIP34 PLCC37 UBE" "DIP35 PLCC38 A19" "DIP36 PLCC40 A18"
+      "DIP37 PLCC41 A17" "DIP38 PLCC42 A16" "DIP39 PLCC43 AD15" "NC PLCC18"
+      "NC PLCC39" "Net-(C1-Pad1)" "Net-(U1-Pad18)" "Net-(U1-Pad22)" "Net-(U1-Pad24)"
+      (circuit
+        (use_via "Via[0-1]_800:400_um")
+      )
+      (rule
+        (width 250)
+        (clearance 200)
+      )
+    )
+    (class GND GND
+      (circuit
+        (use_via "Via[0-1]_800:400_um")
+      )
+      (rule
+        (width 400)
+        (clearance 200)
+      )
+    )
+  )
+  (wiring
+    (wire (path B.Cu 250  179121 -78028.8  177796 -76703.8  177796 -72215  178332 -71679
+            180399 -71679)(net "DIP33 PLCC36 SLG")(type route))
+    (wire (path F.Cu 400  179121 -80568.8  177721 -79168.8)(net "DIP31 PLCC34 HLDRQ")(type route))
+    (wire (path F.Cu 400  178530 -76759  180399 -76759)(net "DIP31 PLCC34 HLDRQ")(type route))
+    (wire (path F.Cu 400  177721 -79168.8  177721 -77568.5  178530 -76759)(net "DIP31 PLCC34 HLDRQ")(type route))
+    (wire (path F.Cu 250  179121 -72948.8  177796 -71623.8)(net "DIP37 PLCC41 A17")(type route))
+    (wire (path F.Cu 250  177796 -64122.2  180399 -61519)(net "DIP37 PLCC41 A17")(type route))
+    (wire (path F.Cu 250  177796 -71623.8  177796 -64122.2)(net "DIP37 PLCC41 A17")(type route))
+    (wire (path F.Cu 250  179121 -70408.8  179121 -65337.2  180399 -64059)(net "DIP36 PLCC40 A18")(type route))
+    (wire (path F.Cu 250  176581 -70408.8  176581 -62797.2  180399 -58979)(net "DIP38 PLCC42 A16")(type route))
+    (wire (path F.Cu 250  180399 -56439  175545 -61293.4)(net "DIP39 PLCC43 AD15")(type route))
+    (wire (path F.Cu 250  175545 -71912.6  176581 -72948.8)(net "DIP39 PLCC43 AD15")(type route))
+    (wire (path F.Cu 250  175545 -61293.4  175545 -71912.6)(net "DIP39 PLCC43 AD15")(type route))
+    (wire (path F.Cu 250  180399 -69139  183515 -72255  183515 -74271  181979 -75807)(net "DIP34 PLCC37 UBE")(type route))
+    (wire (path B.Cu 250  180399 -74219  182145 -74219)(net "DIP32 PLCC35 RD")(type route))
+    (wire (path B.Cu 250  182986 -75059.6  182986 -76703.8)(net "DIP32 PLCC35 RD")(type route))
+    (wire (path B.Cu 250  182145 -74219  182986 -75059.6)(net "DIP32 PLCC35 RD")(type route))
+    (wire (path B.Cu 250  182986 -76703.8  181661 -78028.8)(net "DIP32 PLCC35 RD")(type route))
+    (wire (path B.Cu 250  165159 -94539  167925 -91773.4  167925 -87152.6  166421 -85648.8)(net "DIP17 PLCC19 NMI")(type route))
+    (wire (path F.Cu 250  165159 -89459  166905 -89459)(net "DIP15 PLCC16 AD1")(type route))
+    (wire (path F.Cu 250  167746 -88618  167746 -84433.8)(net "DIP15 PLCC16 AD1")(type route))
+    (wire (path F.Cu 250  166905 -89459  167746 -88618)(net "DIP15 PLCC16 AD1")(type route))
+    (wire (path F.Cu 250  167746 -84433.8  166421 -83108.8)(net "DIP15 PLCC16 AD1")(type route))
+    (wire (path F.Cu 250  165159 -91999  163881 -90720.8  163881 -85648.8)(net "DIP16 PLCC17 AD0")(type route))
+    (wire (path B.Cu 250  165159 -86919  163397 -86919  162556 -86078  162556 -84433.8
+            163881 -83108.8)(net "DIP14 PLCC15 AD2")(type route))
+    (wire (path B.Cu 250  165159 -84379  166905 -84379)(net "DIP13 PLCC14 AD3")(type route))
+    (wire (path B.Cu 250  167746 -83538  167746 -81893.8)(net "DIP13 PLCC14 AD3")(type route))
+    (wire (path B.Cu 250  166905 -84379  167746 -83538)(net "DIP13 PLCC14 AD3")(type route))
+    (wire (path B.Cu 250  167746 -81893.8  166421 -80568.8)(net "DIP13 PLCC14 AD3")(type route))
+    (wire (path B.Cu 250  165159 -56439  170205 -61485.4)(net "DIP02 PLCC03 AD14")(type route))
+    (wire (path B.Cu 250  170790 -72237.6  171501 -72948.8)(net "DIP02 PLCC03 AD14")(type route))
+    (wire (path B.Cu 250  170205 -71653.4  170790 -72237.6)(net "DIP02 PLCC03 AD14")(type route))
+    (wire (path B.Cu 250  170205 -61485.4  170205 -71653.4)(net "DIP02 PLCC03 AD14")(type route))
+    (wire (path B.Cu 250  167792 -71780.4  168250 -72237.6  168961 -72948.8)(net "DIP04 PLCC05 AD12")(type route))
+    (wire (path B.Cu 250  167792 -64152.4  167792 -71780.4)(net "DIP04 PLCC05 AD12")(type route))
+    (wire (path B.Cu 250  165159 -61519  167792 -64152.4)(net "DIP04 PLCC05 AD12")(type route))
+    (wire (path B.Cu 250  178410 -72237.6  179121 -72948.8)(net "DIP37 PLCC41 A17")(type route))
+    (wire (path B.Cu 250  165159 -53899  166209 -53899  171501 -59190.8  171501 -69403
+            171501 -70408.8)(net "DIP01 PLCC02 IC")(type route))
+    (wire (path B.Cu 250  168961 -70408.8  168961 -62780.8  165159 -58979)(net "DIP03 PLCC04 AD13")(type route))
+    (wire (path B.Cu 250  166421 -65320.8  165159 -64059)(net "DIP04 PLCC06 AD11")(type route))
+    (wire (path B.Cu 250  166421 -70408.8  166421 -65320.8)(net "DIP04 PLCC06 AD11")(type route))
+    (wire (path F.Cu 250  167132 -72237.6  166421 -72948.8)(net "DIP07 PLCC08 AD9")(type route))
+    (wire (path F.Cu 250  167746 -71623.8  166421 -72948.8)(net "DIP07 PLCC08 AD9")(type route))
+    (wire (path F.Cu 250  167746 -69979.6  167746 -71623.8)(net "DIP07 PLCC08 AD9")(type route))
+    (wire (path F.Cu 250  165159 -69139  166905 -69139  167746 -69979.6)(net "DIP07 PLCC08 AD9")(type route))
+    (wire (path B.Cu 250  165159 -74227  166421 -75488.8)(net "DIP09 PLCC10 AD7")(type route))
+    (wire (path B.Cu 250  165159 -74219  165159 -74227)(net "DIP09 PLCC10 AD7")(type route))
+    (wire (path B.Cu 250  166421 -80568.8  166421 -80577.2)(net "DIP13 PLCC14 AD3")(type route))
+    (wire (path B.Cu 250  165159 -66599  163881 -67877.2  163881 -72948.8)(net "DIP06 PLCC07 AD10")(type route))
+    (wire (path F.Cu 250  165159 -71679  163396 -71679)(net "DIP08 PLCC09 AD8")(type route))
+    (wire (path F.Cu 250  162556 -72519.6  162556 -74163.8)(net "DIP08 PLCC09 AD8")(type route))
+    (wire (path F.Cu 250  163396 -71679  162556 -72519.6)(net "DIP08 PLCC09 AD8")(type route))
+    (wire (path F.Cu 250  162556 -74163.8  163881 -75488.8)(net "DIP08 PLCC09 AD8")(type route))
+    (wire (path B.Cu 250  165159 -76759  165151 -76759  163881 -78028.8)(net "DIP10 PLCC11 AD6")(type route))
+    (wire (path B.Cu 250  163881 -83108.8  163889 -83108.8)(net "DIP14 PLCC15 AD2")(type route))
+    (wire (path B.Cu 250  165959 -98819  165159 -99619)(net "DIP19 PLCC21 CLK")(type route))
+    (wire (path B.Cu 250  170205 -94572.6  165959 -98819)(net "DIP19 PLCC21 CLK")(type route))
+    (wire (path B.Cu 250  170205 -86893.4  170205 -94572.6)(net "DIP19 PLCC21 CLK")(type route))
+    (wire (path B.Cu 250  168961 -85648.8  170205 -86893.4)(net "DIP19 PLCC21 CLK")(type route))
+    (wire (path B.Cu 250  180399 -99619  175336 -94556.2  175336 -86944.2)(net "DIP22 PLCC25 READY")(type route))
+    (wire (path B.Cu 250  174752 -86360  174041 -85648.8)(net "DIP22 PLCC25 READY")(type route))
+    (wire (path B.Cu 250  175336 -86944.2  174752 -86360)(net "DIP22 PLCC25 READY")(type route))
+    (wire (path B.Cu 250  177673 -91813  177673 -86741)(net "DIP24 PLCC27 INTAK")(type route))
+    (wire (path B.Cu 250  180399 -94539  177673 -91813)(net "DIP24 PLCC27 INTAK")(type route))
+    (wire (path B.Cu 250  177673 -86741  177292 -86360  176581 -85648.8)(net "DIP24 PLCC27 INTAK")(type route))
+    (wire (path B.Cu 250  181661 -88197.2  181661 -85648.8)(net "DIP26 PLCC29 BUFEN")(type route))
+    (wire (path B.Cu 250  180399 -89459  181661 -88197.2)(net "DIP26 PLCC29 BUFEN")(type route))
+    (wire (path B.Cu 250  168961 -88188.8  168961 -93277.2  165159 -97079)(net "DIP18 PLCC20 INT")(type route))
+    (wire (path B.Cu 250  174041 -95800.8  180399 -102159)(net "DIP21 PLCC24 RESET")(type route))
+    (wire (path B.Cu 250  174041 -88188.8  174041 -95800.8)(net "DIP21 PLCC24 RESET")(type route))
+    (wire (path B.Cu 250  176581 -88188.8  176581 -93260.8  180399 -97079)(net "DIP23 PLCC26 POLL")(type route))
+    (wire (path B.Cu 250  179121 -88188.8  179121 -90720.8  180399 -91999)(net "DIP25 PLCC28 ASTB")(type route))
+    (wire (path B.Cu 250  179129 -85648.8  180399 -86919)(net "DIP27 PLCC30 BUFRW")(type route))
+    (wire (path B.Cu 250  179121 -85648.8  179129 -85648.8)(net "DIP27 PLCC30 BUFRW")(type route))
+    (wire (path B.Cu 250  179129 -83108.8  180399 -81839)(net "DIP29 PLCC32 WR")(type route))
+    (wire (path B.Cu 250  179121 -83108.8  179129 -83108.8)(net "DIP29 PLCC32 WR")(type route))
+    (wire (path B.Cu 250  180399 -84379  180399 -84370.6  181661 -83108.8)(net "DIP28 PLCC31 IOM")(type route))
+    (wire (path B.Cu 250  181661 -78028.8  181661 -78020.8)(net "DIP32 PLCC35 RD")(type route))
+    (wire (path F.Cu 400  179121 -80568.8  179129 -80568.8)(net "DIP31 PLCC34 HLDRQ")(type route))
+    (wire (path F.Cu 250  173990 -65887.5  174142 -66040)(net "Net-(C1-Pad1)")(type route))
+    (wire (path F.Cu 250  174041 -66141.7  174142 -66040)(net "Net-(C1-Pad1)")(type route))
+    (wire (path F.Cu 250  174041 -70408.8  174041 -66141.7)(net "Net-(C1-Pad1)")(type route))
+    (wire (path F.Cu 250  173990 -64770  173990 -65887.5)(net "Net-(C1-Pad1)")(type route))
+    (wire (path F.Cu 250  174142 -70307.1  174041 -70408.8)(net "Net-(C1-Pad1)")(type route))
+    (wire (path B.Cu 250  174041 -64719.2  173990 -64770)(net "Net-(C1-Pad1)")(type route))
+    (wire (path B.Cu 250  174041 -60257.2  174041 -64719.2)(net "Net-(C1-Pad1)")(type route))
+    (wire (path B.Cu 250  174041 -60257.2  180399 -53899)(net "Net-(C1-Pad1)")(type route))
+    (wire (path F.Cu 400  165159 -79299  165159 -79290.6)(net "DIP11 PLCC12 AD5")(type route))
+    (wire (path B.Cu 400  165159 -79290.6  166421 -78028.8)(net "DIP11 PLCC12 AD5")(type route))
+    (via "Via[0-1]_800:400_um"  173990 -64770 (net "Net-(C1-Pad1)")(type route))
+  )
+)
