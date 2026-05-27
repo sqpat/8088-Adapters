@@ -1,5 +1,0 @@
-(sym_lib_table
-	(version 7)
-	(lib (name "plcc44_16bitrom") (type "Legacy") (uri "${KIPRJMOD}/plcc44_16bitrom.lib") (options "") (descr ""))
-	(lib (name "plcc44_adapter-cache") (type "Legacy") (uri "/Users/patrickgoncalves/Downloads/plcc44_to_dip40_adapter-main/plcc44_adapter-cache.lib") (options "") (descr "Legacy project cache library"))
-)
