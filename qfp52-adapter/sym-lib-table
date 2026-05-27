@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "plcc44_16bitrom") (type "Legacy") (uri "${KIPRJMOD}/plcc44_16bitrom.lib") (options "") (descr ""))
+)
